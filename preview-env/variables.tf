@@ -5,7 +5,7 @@ variable "environment_tag" {
 
 variable "region" {
   description = "The region Terraform deploys your instance"
-  default     = "us-east-2"
+  default     = "eu-north-1"
 }
 
 variable "is_prod" {
